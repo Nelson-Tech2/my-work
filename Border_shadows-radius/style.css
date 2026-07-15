@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 24px;
+    background: #f5f5f5;
+}
+
+.row{
+    display:flex ;
+    gap: 24px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.title{
+ width: 140px;
+ height: 80px;
+ background: #457b9d;
+ color: white;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ padding: 8px;
+ font-size: 13px;
+}
+
+.title-square{
+    border-radius: 0;
+}
+
+.title-rounded{
+    border-radius: 12px;
+}
+
+.title-pill{
+    border-radius: 999px;
+}
+
+.avatar-demo{
+    width: 80px;
+    height: 80px;
+    background: #e63946;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    padding: 8px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.card{
+    width: 260px;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+}
+
+.Card-Flat{
+border: 1px solid #ddd;
+}
+
+.Card-Elevated{
+/* offset-x offset-y blur-radius clor*/
+box-shadow: 0 4px 12px rgb(0, 0, 0, 0.6);
+}

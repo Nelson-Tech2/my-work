@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 24px;
+    line-height: 1.6;
+}
+
+.block-demo{
+    background-color: #454545;
+    color: white;
+    padding: 12px;
+    margin-bottom:8px ;
+    width: 500px;
+}
+
+.inline-demo{
+    background-color: red;
+    color: white;
+    padding:4px 8px;
+    width: 3000px;
+    height: 4000px;
+}
+
+.inline-block-demo{
+background-color: green;
+color: white;
+padding: 10px 16px;
+width: 100px;
+border-radius: 6px;
+margin-right: 8px;
+text-align: center;
+}

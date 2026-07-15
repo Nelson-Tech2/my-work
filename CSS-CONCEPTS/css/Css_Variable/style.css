@@ -1,0 +1,38 @@
+:root{
+    --color-primary:#2a9d8f;
+    --color-text:#1a1a2e;
+    --color-bg:#ffffff;
+    --spacing-unit:16px;
+    --radius:8px
+}
+
+.body{
+    background: var(--color-bg);
+    color:var(--color-text);
+    padding:var(--spacing-unit);
+}
+
+.card{
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    padding: var(--spacing-unit);
+    margin-bottom: var(--spacing-unit);
+}
+
+.btn{
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    border: none;
+    padding: 10px 40px ;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    cursor: pointer;
+}
+/*Overriding variable locally just for a particular element 
+everything is going to stay thesame, only this card picks the color defined*/
+.card--dark{
+    --bg-color:#1a1a2a;
+    --text-color:#f1faee;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}

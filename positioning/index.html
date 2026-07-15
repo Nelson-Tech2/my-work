@@ -1,0 +1,66 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning in Css</title>
+</head>
+<body>
+    <h1>positioning</h1>
+
+    <h2>static positioning (this is the fdefault)</h2>
+    <div class="demo-box">
+      <div class="box-static">
+        i am static. top/left/right/bottom to nothing on me
+
+      </div>
+    </div>
+    <h2>relative</h2>
+    <div class="demo-box positioned-parent">
+     <div class="box">
+      .... i am absolute, positioned relative to that parent, not the page.
+       i have beed removered from normal flow entirely
+     </div>
+    </div>
+      <h2>Absolute with NO positioned parent (this is a common mistake, shown deliberately)</h2>
+    <div class="demo-box">
+      <div class="box">
+        .... so i end up positioned relative to the whole page instead. This is
+         almost never what you want
+      </div>
+    </div>
+  <h2>Fixed positioning</h2>
+  <p>Scroll this page --- the box below stays glued to the same spot in the browser, ignoring scroll entirelyu</p>
+
+<div class="box-fixed-box"></div>
+<h2>sticky positioning</h2>
+<div class="sticky-demo-scroll">
+    <div class="box">
+        i stick to the top once you scroll pass container
+    </div>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+<h2>z-inbox</h2>
+<div class="demo-box">
+    <div class="box">Back (z-index: 1)</div>
+    <div class="box">Back (z-index: 1)</div>    
+</div>
+<div style="height: 600px"><!---- spacer s0 the fixed box demo above has room to show that it real----> </div>
+</body>
+</html>
