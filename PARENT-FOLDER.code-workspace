@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Recipe-website"
+		},
+		{
+			"path": "../git_nelo"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "PARENT-FOLDER"
+	}
+}

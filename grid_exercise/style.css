@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 24px;
+}
+.grid-page{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    "footer footer";
+    gap: 8px;
+    height: 300px;
+    margin-bottom: 32px;
+}
+.area-header{
+    grid-area: header;
+    background-color: blue;
+}
+.area-sidebar{
+    grid-area: sidebar;
+    background-color: rgb(14, 163, 222);
+}
+.area-main{
+    grid-area: main;
+    background-color: black;
+    color: rgb(222, 13, 13);
+}
+.area-footer{
+    grid-area: footer;
+    background-color: rgb(236, 10, 74);
+}
+.product-card{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+
+}
+.prod-card{
+     background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.nice-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+.very-card{
+    background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.good{
+    grid-column: span 3;
+}
+.name-grid{
+    display: grid;
+    grid-template-columns: repeat(4,2fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+.prod5-card{
+    background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.relative{
+    grid-column: span 2;
+}

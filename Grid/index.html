@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Grid</h1>
+    <p>a flex box is one-diamentional(a row or a column). Grid is 
+        two-diamentional (rows and column at once) -- reach for grid the moment
+        you're thinking in true table like layout
+    </p>
+    <p>Pattern 1 : Simple product Grid</p>
+    <div class="product-grid">
+        <div class="product-card">Product 1</div>
+        <div class="product-card">Product 2</div>
+        <div class="product-card">Product 3</div>
+        <div class="product-card">Product 4</div>
+        <div class="product-card">Product 5</div>
+        <div class="product-card">Product 6</div>
+    </div>
+    <p>Pattern 2: Named Areas (a full page skelekon)</p>
+    <div class="page-grid">
+        <header class="area-header">Header</header>
+        <aside class="area-sidebar">Sidebar</aside>
+        <main class="area-main">Content</main>
+        <footer class="area-footer">Footer</footer>
+    </div>
+    <p>Pattern 3: Dashboard-style mixed grid</p>
+    <div class="dashboard-grid">
+       <div class="dash-title dash-wide">width chart (spans 2 columns)</div>
+       <div class="dash-title">Small Title</div>
+       <div class="dash-title">Small Title</div>
+       <div class="dash-title">Small Title</div>
+
+    </div>
+</body>
+</html>

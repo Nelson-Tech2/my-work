@@ -1,0 +1,25 @@
+body{
+    font-family: sans-serif;
+    padding: 24px;
+}
+
+.page{
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.sidebar{
+    position: sticky;
+    top: 0;
+    width: 200px;
+    background-color: #457b9d;
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.content{
+    flex: 1;
+    line-height: 1.6;
+}

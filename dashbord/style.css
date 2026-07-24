@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 24px;
+}
+.grid-page{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    "footer footer";
+    gap: 8px;
+    height: 300px;
+    margin-bottom: 32px;
+}
+.area-header{
+    grid-area: header;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.area-sidebar{
+    grid-area: sidebar;
+    background-color: red;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.area-main{
+    grid-area: main;
+    background-color: white;
+    color: black;
+}
+.area-footer{
+    grid-area: footer;
+    background-color: orange;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+
+}
+.alphabet{
+     background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.num{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+.ppp{
+    background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.ppr{
+    grid-column: span 3;
+}
+.let{
+    display: grid;
+    grid-template-columns: repeat(4,2fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+.aaa{
+    background-color: #f1faee;
+    border: 1px  solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+.aar{
+    grid-column: span 2;
+}

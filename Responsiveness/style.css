@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 24px;
+}
+
+/*mobile first approach write the base styles for the smaller screen first use then min-width 
+media queries to add complexity as the screen grows. this is the industray standard direction 
+not the only way it can be done, but worth building as a default habit
+*/
+
+.responsive-nav{
+    padding: 15px;
+    display: flex;
+    background-color: #1a1a2e;
+    justify-content: space-between;
+  
+    flex-direction: column;
+    
+}
+.logo{
+    color: white;
+}
+.nav-links{
+    gap: 16px;
+    padding: 15px;
+    color: white;
+    display: flex;
+flex-direction: column;
+}
+.nav-links a{
+    color: white;
+    display: flex;
+    gap: 16px;
+    padding: 15px;
+    flex-direction: column;
+     text-decoration: none;
+}
+.responsive-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+}
+.grid-item{
+margin-bottom: 32px;
+border: 1px solid #ddd;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: #f1faee;
+padding: 16px;
+border-radius: 8px;
+}
+.responsive-text{
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+@media (min-width: 600px){
+    .responsive-nav{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav-links{
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .responsive-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .responsive-text{
+        font-size: 1.5rem;
+    }
+}
+@media(min-width: 900px){
+.responsive-nav{
+    flex-direction: row;
+     justify-content: space-between;
+        align-items: center;
+}
+
+.nav-links{
+     flex-direction: row;
+        gap: 20px;
+}
+.responsive-grid{
+    grid-template-columns: repeat(3, 1fr);
+}
+.responsive-text{
+     font-size: 1.5rem;
+}
+
+}
+    

@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Positioning in Css</title>
+    <title>Positioning in Css</title>.
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <h1>positioning</h1>
@@ -17,14 +18,14 @@
     </div>
     <h2>relative</h2>
     <div class="demo-box positioned-parent">
-     <div class="box">
+     <div class="box relative-box">
       .... i am absolute, positioned relative to that parent, not the page.
        i have beed removered from normal flow entirely
      </div>
     </div>
       <h2>Absolute with NO positioned parent (this is a common mistake, shown deliberately)</h2>
-    <div class="demo-box">
-      <div class="box">
+    <div class="demo-box positioned-box">
+      <div class="box absolute-box-orphan">
         .... so i end up positioned relative to the whole page instead. This is
          almost never what you want
       </div>
@@ -32,10 +33,10 @@
   <h2>Fixed positioning</h2>
   <p>Scroll this page --- the box below stays glued to the same spot in the browser, ignoring scroll entirelyu</p>
 
-<div class="box-fixed-box"></div>
+<div class="box fixed-box">Nelo-Boy</div>
 <h2>sticky positioning</h2>
 <div class="sticky-demo-scroll">
-    <div class="box">
+    <div class="box sticky-box">
         i stick to the top once you scroll pass container
     </div>
 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
@@ -57,9 +58,9 @@
 </div>
 
 <h2>z-inbox</h2>
-<div class="demo-box">
-    <div class="box">Back (z-index: 1)</div>
-    <div class="box">Back (z-index: 1)</div>    
+<div class="demo-box positioned-parent">
+    <div class="box z-box z-back">Back (z-index: 1)</div>
+    <div class="box z-box z-front">Front (z-index: 2)</div>    
 </div>
 <div style="height: 600px"><!---- spacer s0 the fixed box demo above has room to show that it real----> </div>
 </body>

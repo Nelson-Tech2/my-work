@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 24px;
+}
+
+/*Pattern 1: Nav Bar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1a2e;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 32px;
+    padding: 16px 24px;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+     gap: 5px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+}
+/*Pattern2: Centering -- the classic flexbox usecase*/
+.center-demo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    background-color: #f1faee;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.centered-box{
+  background: #2a9d8f;
+  color: white;
+  padding: 16px 24px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/*Pattern3: Row of equal cards*/
+
+.card-row{
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.start-card{
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.start-number{
+ font-size: 1.5rem;
+ font-weight: 700;
+ margin: 0 0 4px;
+ color: #1a1a2e;    
+}
+
+.start-lable{
+    margin: 0;
+    color: #636262;
+    font-size: 0.9rem;
+}
+
+/*Pattern4*/
+
+.layout-demo{
+    display:flex;
+    height: 200px;
+  padding: 16px;
+}
+
+.sidebar-demo{
+    width: 200px;
+    flex-shrink: 0;
+    background-color: #457b9d;
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.main-demo{
+    background-color: #f1faee;
+    padding: 16px;
+    border-radius: 8px;
+}
